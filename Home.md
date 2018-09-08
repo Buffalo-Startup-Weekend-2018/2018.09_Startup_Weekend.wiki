@@ -30,5 +30,12 @@
   * Resolution: Distribute graphical usage
   * It is practical storage-wise for each computer because it would only be tackling the source code which is comparatively smaller in size, and it can be compressed if needed
 * Food Expiry & Spoilage Predictive Analysis Platform (DLT)
+  * Allows consumers to know what they are buying
+  * Possible platform concern: how would the tracker know when people throw out food because it is contaminated or because it is expired?
+  * Possible tech: IoT pipelines, bar code sensors
 * Decentralized Twitch (DLT?)
+  * Funding: advertising, donations
 * Decentralized Company Sponsorships? (DLT?)
+* Decentralized CPU Engine
+  * Problem: Universities often have to use a supercomputer for computing genomic data
+  * Resolution: Universities could use this platform instead to help expedite the compile time process
